@@ -23,6 +23,6 @@ I adapted a LangChain template to query my PDFs with GPT-4. The app shows the pa
 I trained a MobileNetV2 classifier in PyTorch and built a Flask app to process images and video.
 
 **[Neural networks in PyTorch](https://github.com/runsagents/ML_Portfolio)** · [Dec 2020](https://github.com/runsagents/ML_Portfolio/commit/7026253b7e39db8f1c2b7543de14923db34ff8b2)  
-In this [notebook](https://github.com/runsagents/ML_Portfolio/blob/7026253b7e39db8f1c2b7543de14923db34ff8b2/CNN%20and%20batch%20from%20scratch.ipynb), I implemented convolution and max pooling, then checked the gradients numerically.
+In this [Colab notebook](https://colab.research.google.com/github/runsagents/ML_Portfolio/blob/7026253b7e39db8f1c2b7543de14923db34ff8b2/CNN%20and%20batch%20from%20scratch.ipynb), I implemented convolution and max pooling, then checked the gradients numerically.
 
 [Website](https://shakhzod.tech) · [LinkedIn](https://www.linkedin.com/in/shushukurov/) · [X](https://x.com/runsagents)
