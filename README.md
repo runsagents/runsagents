@@ -12,7 +12,7 @@ I'm particularly interested in how AI agents make decisions, how we evaluate the
 Why did a merchant’s payout go missing? [Replay the investigation](https://runsagents.github.io/settlement-proof/) and see where a small language model got the diagnosis wrong.
 
 **[Second Opinion Bench](https://github.com/runsagents/second-opinion-bench)**  
-Does a second AI reviewer catch mistakes the first one misses? A benchmark with 12 deliberately introduced software defects.
+I tested two coding models on six payment bugs. [Replay the backtest](https://runsagents.github.io/second-opinion-bench/) to see why starting with the smaller model used nearly twice as many tokens for the same ten passes.
 
 **[Agent Fleet Control](https://github.com/runsagents/agent-fleet-control)**  
 A command-line tool that gives coding agents separate Git workspaces and flags overlapping file assignments before work starts.
