@@ -14,11 +14,15 @@ Why did a merchant’s payout go missing? [Replay the investigation](https://run
 **[Second Opinion Bench](https://github.com/runsagents/second-opinion-bench)**  
 I tested two coding models on six payment bugs. [Replay the backtest](https://runsagents.github.io/second-opinion-bench/) to see why starting with the smaller model used nearly twice as many tokens for the same ten passes.
 
-**[Agent Fleet Control](https://github.com/runsagents/agent-fleet-control)**  
-A command-line tool that gives coding agents separate Git workspaces and flags overlapping file assignments before work starts.
-
 ## Earlier work
 
-[Computer vision, 2021](https://github.com/runsagents/FaceMaskDetector) · [Machine learning from scratch, 2020–21](https://github.com/runsagents/ML_Portfolio) · [Document retrieval with GPT-4, 2023](https://github.com/runsagents/LLM_chatbot)
+**[PDF question answering (RAG)](https://github.com/runsagents/LLM_chatbot)** · [Aug 2023](https://github.com/runsagents/LLM_chatbot/commit/35b8f4e7d0a7dd6eb114379fa09fa786fe508deb)  
+I adapted a LangChain template to query my PDFs with GPT-4. The app shows the passages retrieved from Pinecone alongside each answer.
+
+**[Face mask detection](https://github.com/runsagents/FaceMaskDetector)** · [Jan 2021](https://github.com/runsagents/FaceMaskDetector/commit/beb91776a1aa73462c15b5a4657fa53493684381)  
+I trained a MobileNetV2 classifier in PyTorch and built a Flask app to process images and video.
+
+**[Neural networks in PyTorch](https://github.com/runsagents/ML_Portfolio)** · [Dec 2020](https://github.com/runsagents/ML_Portfolio/commit/7026253b7e39db8f1c2b7543de14923db34ff8b2)  
+In this [notebook](https://github.com/runsagents/ML_Portfolio/blob/7026253b7e39db8f1c2b7543de14923db34ff8b2/CNN%20and%20batch%20from%20scratch.ipynb), I implemented convolution and max pooling, then checked the gradients numerically.
 
 [Website](https://shakhzod.tech) · [LinkedIn](https://www.linkedin.com/in/shushukurov/) · [X](https://x.com/runsagents)
