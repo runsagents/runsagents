@@ -17,7 +17,7 @@ I tested two coding models on six payment bugs. [Replay the backtest](https://ru
 ## Earlier work
 
 **[PDF question answering (RAG)](https://github.com/runsagents/LLM_chatbot)** · [Aug 2023](https://github.com/runsagents/LLM_chatbot/commit/35b8f4e7d0a7dd6eb114379fa09fa786fe508deb)  
-I adapted a LangChain template to query my PDFs with GPT-4. The app shows the passages retrieved from Pinecone alongside each answer.
+I used LangChain and Pinecone to search across PDFs. I prompted GPT-4 to suggest three follow-up questions based on the matching passages.
 
 **[Face mask detection](https://github.com/runsagents/FaceMaskDetector)** · [Jan 2021](https://github.com/runsagents/FaceMaskDetector/commit/beb91776a1aa73462c15b5a4657fa53493684381)  
 I trained a MobileNetV2 classifier in PyTorch and built a Flask app to process images and video.
