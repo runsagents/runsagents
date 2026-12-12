@@ -8,8 +8,8 @@ I'm particularly interested in how AI agents make decisions, how we evaluate the
 
 ## Selected projects
 
-**[Settlement Proof](https://github.com/runsagents/settlement-proof)**  
-How can an AI agent verify that a payment actually settled? A read-only reconciliation tool using simulated financial records.
+**[Settlement Investigator](https://github.com/runsagents/settlement-proof)**  
+Why did a merchant’s payout go missing? [Replay the investigation](https://runsagents.github.io/settlement-proof/) and see where a small language model got the diagnosis wrong.
 
 **[Second Opinion Bench](https://github.com/runsagents/second-opinion-bench)**  
 Does a second AI reviewer catch mistakes the first one misses? A benchmark with 12 deliberately introduced software defects.
